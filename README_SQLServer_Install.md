@@ -6,7 +6,7 @@ This guide shows **exactly 20 steps** to install **SQL Server Express**, **SQL S
 
 
 ### SQL Server Installation Process Video Link :
- https://streamable.com/ypp4v6
+ [https://streamable.com/ypp4v6](https://drive.google.com/file/d/1IZvAwNLN22yvfmv1Urc-X2gXyi8s9Ptq/view)
 
 ---
 
